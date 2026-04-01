@@ -5,6 +5,9 @@ import sys
 from tinker_cookbook import cli_utils, model_info
 from tinker_cookbook.recipes.math_rl.math_env import Gsm8kDatasetBuilder
 from tinker_cookbook.rl import train
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def build_config_blueprint() -> chz.Blueprint[train.Config]:
